@@ -7,12 +7,25 @@ Premium, fast, and made to feel custom — never like a template.
 
 ## Live work
 
-| Project | Type | What's inside |
-|---|---|---|
-| **[Racing Andar Group](https://racingandargroup.ro)** | Car dealership | Presentation site + live car inventory, CMS for the owner, fast static build |
-| **[AutoAsh](https://autoash.ro)** | Premium used-car dealer | Full rebuild from WordPress to a fast custom site, plus ongoing SEO |
-| **[Love & Care Retreat](https://loveandcareretreat.com)** | Wellness brand | Brand profile page and lead-magnet landing pages |
-| **[lumarastudio.agency](https://lumarastudio.agency)** | Studio site | Our own home, with concepts and templates for clients |
+### [Racing Andar Group](https://racingandargroup.ro) — car dealership, Bucharest
+Presentation site with a live car inventory, a CMS the owner updates himself, and a fast static build.
+
+[![Racing Andar Group website](screenshots/racing-andar-group.png)](https://racingandargroup.ro)
+
+### [AutoAsh](https://autoash.ro) — premium used-car dealer
+Full rebuild from WordPress to a fast custom site, with credit-application flow and ongoing SEO.
+
+[![AutoAsh website](screenshots/autoash.png)](https://autoash.ro)
+
+### [Love & Care Retreat](https://loveandcareretreat.com) — wellness brand
+Bilingual (RO/EN) brand website with booking calls-to-action and lead-magnet landing pages.
+
+[![Love & Care Retreat website](screenshots/love-and-care-retreat.png)](https://loveandcareretreat.com)
+
+### [lumarastudio.agency](https://lumarastudio.agency) — our studio
+Our own home, with portfolio, process, packages and concepts clients can preview.
+
+[![Lumara Studio website](screenshots/lumara-studio.png)](https://lumarastudio.agency)
 
 > Most client source code is private. This repo is the public window into the work.
 
