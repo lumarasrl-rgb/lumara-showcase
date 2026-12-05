@@ -10,7 +10,7 @@ Premium, fast, and made to feel custom — never like a template.
 | Project | Type | What's inside |
 |---|---|---|
 | **[Racing Andar Group](https://racingandargroup.ro)** | Car dealership | Presentation site + live car inventory, CMS for the owner, fast static build |
-| **[AutoAsh](https://autoash.ro)** | Premium used-car dealer | Ongoing SEO work and site automation |
+| **[AutoAsh](https://autoash.ro)** | Premium used-car dealer | Full rebuild from WordPress to a fast custom site, plus ongoing SEO |
 | **[Love & Care Retreat](https://loveandcareretreat.com)** | Wellness brand | Brand profile page and lead-magnet landing pages |
 | **[lumarastudio.agency](https://lumarastudio.agency)** | Studio site | Our own home, with concepts and templates for clients |
 
