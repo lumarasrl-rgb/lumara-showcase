@@ -27,6 +27,19 @@ Our own home, with portfolio, process, packages and concepts clients can preview
 
 [![Lumara Studio website](screenshots/lumara-studio.png)](https://lumarastudio.agency)
 
+---
+
+## Concepts — what we could build for you
+
+Original design directions by Lumara Studio, made to show range. The brands are fictional; photos are AI-generated.
+
+| | |
+|---|---|
+| **Aurelle — fine jewellery**<br>Deep burgundy, serif type, arched product frame, a floating product card. Made for high-ticket pieces and bookings. | **Casa Nord — furniture & interiors**<br>Full-bleed room photo, quiet centred type, showroom booking next to the shop. Made for premium e-commerce. |
+| [![Jewellery concept](concepts/jewellery.png)](concepts/jewellery.png) | [![Interior concept](concepts/interior.png)](concepts/interior.png) |
+| **Vale — fashion e-shop**<br>Bold product page: big type, clear sizes, one strong add-to-cart. Made for conversion. | **Maison Sève — beauty clinic**<br>Warm cream palette, honest copy, consultation first, proof next to the photo. Made for clinics and salons. |
+| [![Fashion e-shop concept](concepts/fashion-eshop.png)](concepts/fashion-eshop.png) | [![Beauty clinic concept](concepts/beauty-clinic.png)](concepts/beauty-clinic.png) |
+
 > Most client source code is private. This repo is the public window into the work.
 
 ---
