@@ -22,10 +22,10 @@ Bilingual (RO/EN) brand website with booking calls-to-action and lead-magnet lan
 
 [![Love & Care Retreat website](screenshots/love-and-care-retreat.png)](https://loveandcareretreat.com)
 
-### [lumarastudio.agency](https://lumarastudio.agency) — our studio
-Our own home, with portfolio, process, packages and concepts clients can preview.
+### [Mario Motorsport](https://mariomotorsport.ro) — car service & motorsport, Pantelimon
+Service and rally workshop site with services, diagnostics, tuning and online booking, plus a live rev-counter hero.
 
-[![Lumara Studio website](screenshots/lumara-studio.png)](https://lumarastudio.agency)
+[![Mario Motorsport website](screenshots/mario-motorsport.png)](https://mariomotorsport.ro)
 
 ---
 
